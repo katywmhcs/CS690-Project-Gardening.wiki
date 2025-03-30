@@ -36,35 +36,34 @@ Content:
 # Use Cases
 UC1. Track Plant Health:
 
-* Lily wants to track the health of her plants (e.g., yellowing leaves).
+* Lily wants to monitor the health of her plants, such as tracking issues like yellowing leaves or wilting stems. She needs a way to log the observed conditions and the maintenance tasks performed, including watering, fertilizing, and pest treatments.
 
-> * Functional Requirement ([FR-1](https://github.com/katywmhcs/CS690-Project-Gardening/issues/1)): Ability to log plant conditions and maintenance routines.
+> * Functional Requirement ([FR-1](https://github.com/katywmhcs/CS690-Project-Gardening/issues/1)): The system shall allow users to record plant health observations and maintenance activities. Users should be able to add descriptions, dates, and any actions taken (e.g., watering, fertilizing) to create a log entry for each plant. The log should be accessible for review and updates.
 
-> * Non-Functional Requirement ([NF-1](https://github.com/katywmhcs/CS690-Project-Gardening/issues/2)): Must be easy to use and accessible on mobile devices.
+> * Non-Functional Requirement ([NF-1](https://github.com/katywmhcs/CS690-Project-Gardening/issues/2)): The interface for tracking plant health must be intuitive, visually clear, and easily navigable, particularly on mobile devices. Input fields should be clearly labeled, and adding new entries should require minimal effort.
 
 
 UC2. Log Planting Dates:
 
-* Lily wants to record when and where she planted bulbs.
+* Lily needs to record when and where she planted bulbs to track the progress and ensure proper care routines. The system should support setting reminders for watering, fertilizing, and seasonal tasks.
 
-> * Functional Requirement ([FR-2](https://github.com/katywmhcs/CS690-Project-Gardening/issues/3)): Date and location recording with reminders for care tasks.
+> * Functional Requirement ([FR-2](https://github.com/katywmhcs/CS690-Project-Gardening/issues/3)): The system shall enable users to record the date and location of planting for each type of bulb or seed. Users should be able to set recurring reminders for essential care activities, and the system should send notifications at specified intervals.
 
-> * Non-Functional Requirement ([NF-2](https://github.com/katywmhcs/CS690-Project-Gardening/issues/4)): Efficient data entry and retrieval.
-
+> * Non-Functional Requirement ([NF-2](https://github.com/katywmhcs/CS690-Project-Gardening/issues/4)): The data entry process should be efficient, allowing users to log planting dates with minimal steps. The system should quickly retrieve stored information and display it clearly when needed.
 
 UC3. Organize Inventory:
 
-* Lily needs to keep track of seeds and supplies.
+* Lily needs a way to manage her gardening supplies, including seeds, fertilizers, and gardening tools. The system should keep track of the quantity, purchase date, and expiration.
 
-> * Functional Requirement ([FR-3](https://github.com/katywmhcs/CS690-Project-Gardening/issues/5)): Maintain a database of seeds with purchase dates and quantity.
-
-> * Non-Functional Requirement ([NF-3](https://github.com/katywmhcs/CS690-Project-Gardening/issues/6)): Quick search and filtering options.
+> * Functional Requirement ([FR-3](https://github.com/katywmhcs/CS690-Project-Gardening/issues/5)): The system shall maintain an inventory database that allows users to log items, including their names, quantities, purchase dates, and relevant notes (like best-before dates). Users should be able to update the inventory as items are used or replenished.
+> * Non-Functional Requirement ([NF-3](https://github.com/katywmhcs/CS690-Project-Gardening/issues/6)): The inventory management interface should support quick searches and sorting by item name, date, or category. Filters should help users find specific items efficiently.
 
 
 UC4. Schedule Gardening Tasks:
 
-* Set reminders for watering, fertilizing, and pest control.
+* Lily wants to stay on top of regular gardening tasks such as watering, fertilizing, pest control, and seasonal care. The system should allow her to set one-time or recurring reminders for each task.
 
-> * Functional Requirement ([FR-4](https://github.com/katywmhcs/CS690-Project-Gardening/issues/7)): Scheduling and notifications.
+> * Functional Requirement ([FR-4](https://github.com/katywmhcs/CS690-Project-Gardening/issues/7)): The system shall provide a scheduling module where users can create, edit, and delete reminders for various gardening tasks. Notifications should be sent as per the user-defined schedule, and completed tasks should be marked automatically or manually.
 
-> * Non-Functional Requirement ([NF-4](https://github.com/katywmhcs/CS690-Project-Gardening/issues/8)): Customize reminder intervals.
+> * Non-Functional Requirement ([NF-4](https://github.com/katywmhcs/CS690-Project-Gardening/issues/8)): The reminder system must support customizable intervals (daily, weekly, monthly) and allow users to pause or cancel reminders without deleting them. The notification settings should be flexible and non-intrusive.
+
