@@ -76,6 +76,9 @@ UC4. Schedule Gardening Tasks:
 
 [UI Design](https://github.com/katywmhcs/CS690-Project-Gardening/wiki/UI-Design) - Console-based UI with a main menu.
 
+[Deployment Document](https://github.com/katywmhcs/CS690-Project-Gardening/wiki/Deployment-Document) - Guide to download the app to your computer.
+
+[User Documentation](https://github.com/katywmhcs/CS690-Project-Gardening/wiki/User-Documentation) - Steps by Steps guide to run the App.
 
 ## Prototype
 
