@@ -67,3 +67,15 @@ UC4. Schedule Gardening Tasks:
 
 > * Non-Functional Requirement ([NF-4](https://github.com/katywmhcs/CS690-Project-Gardening/issues/8)): The reminder system must support customizable intervals (daily, weekly, monthly) and allow users to pause or cancel reminders without deleting them. The notification settings should be flexible and non-intrusive.
 
+
+[Activity Diagram](https://github.com/katywmhcs/CS690-Project-Gardening/wiki/Activity-Diagram) - Activity diagrams model user workflows and system behavior for each major feature.
+
+[Architecture](https://github.com/katywmhcs/CS690-Project-Gardening/wiki/Architecture) - The system follows a Layered Architecture.
+
+[Domain Model](https://github.com/katywmhcs/CS690-Project-Gardening/wiki/Domain-Model) - Core classes and their relationships.
+
+[UI Design](https://github.com/katywmhcs/CS690-Project-Gardening/wiki/UI-Design) - Console-based UI with a main menu.
+
+
+
+
