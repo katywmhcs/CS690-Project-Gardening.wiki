@@ -77,5 +77,12 @@ UC4. Schedule Gardening Tasks:
 [UI Design](https://github.com/katywmhcs/CS690-Project-Gardening/wiki/UI-Design) - Console-based UI with a main menu.
 
 
+## Prototype
+
+
+## Constraints
+* Must use .NET 8
+* Must be a console application
+
 
 
