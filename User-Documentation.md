@@ -13,6 +13,7 @@ This guide walks you through how to use each feature based on the available main
 # Version 2.0 (dated April 13, 2025)
 
 More features added 
+Option 5 to 8
 
 ![Screenshot 2025-04-18 at 12 58 48 PM](https://github.com/user-attachments/assets/a765599d-52dd-4ed7-a3bb-ccf8c54c8511)
 
@@ -116,14 +117,6 @@ Steps:
 2. The application will terminate.
 
 ![Screenshot 2025-04-13 at 12 30 18 PM](https://github.com/user-attachments/assets/c659dd72-ecc5-48ff-bb62-d4e2b713fa26)
-
-
-***
-
-# Version 2.0 (dated April 13, 2025)
-
-More features added 
-![Screenshot 2025-04-18 at 12 58 48 PM](https://github.com/user-attachments/assets/a765599d-52dd-4ed7-a3bb-ccf8c54c8511)
 
 
 ***
