@@ -13,6 +13,7 @@ This guide walks you through how to use each feature based on the available main
 # Version 2.0 (dated April 13, 2025)
 
 More features added 
+
 ![Screenshot 2025-04-18 at 12 58 48 PM](https://github.com/user-attachments/assets/a765599d-52dd-4ed7-a3bb-ccf8c54c8511)
 
 
