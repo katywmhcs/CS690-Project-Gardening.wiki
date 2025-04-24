@@ -15,41 +15,18 @@ Before installing the app, make sure you have the following installed:
 
 Option: Download ZIP
 
-1. Go to the [repository page](https://github.com/katywmhcs/CS690-Project-Gardening)
+1. Go to the [release page](https://github.com/katywmhcs/CS690-Project-Gardening/releases)
 
-2. Click Code > Download ZIP
+2. Click "GardeningProject_V2.0.0.zip" to download
 
 3. Extract the folder to your preferred location
 
 
 ## Running the Application
 
-Using Visual Studio
-
-1. Open GardeningApp.sln in Visual Studio
-
-2. Set the startup project if not already selected
-
-3. Click Start (F5) to run the app
-
-The Console UI will launch and present you with the Main Menu.
+1. Go inside the directory you have unzipped
+2. Run the following command in terminal
+> dotnet Gardening.dll
 
 
-## Features Available in First Release
-> ✅ Log Plant Health
 
-> ✅ View Plant Health History
-
-> ✅ Organize Inventory (Seeds, Tools, Fertilizers)
-
-> ✅ Update or Delete Items from Inventory
-
-
-## Resetting the App
-To start fresh:
-
-1. Close the app
-
-2. Delete the plant_log.json and inventory.json files manually
-
-3. Restart the application
