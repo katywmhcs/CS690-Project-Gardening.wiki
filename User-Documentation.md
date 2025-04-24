@@ -6,7 +6,9 @@ This guide walks you through how to use each feature based on the available main
 
 ***
 
-# Version 3.0 (dated April 20, 2025 - Tentative)
+# Version 3.0 (dated April 23, 2025)
+
+All features available
 
 ***
 
