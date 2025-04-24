@@ -17,7 +17,7 @@ Option: Download ZIP
 
 1. Go to the [release page](https://github.com/katywmhcs/CS690-Project-Gardening/releases)
 
-2. Click "GardeningProject_V2.0.0.zip" to download
+2. Click "GardeningProject_V3.0.0.zip" to download
 
 3. Extract the folder to your preferred location
 
