@@ -10,6 +10,35 @@ This guide walks you through how to use each feature based on the available main
 
 All features available
 
+## 5. Log Planting Date
+
+You can add Plant Name, Plant Date and Notes.
+
+<img width="336" alt="Screenshot 2025-04-23 at 10 45 40 PM" src="https://github.com/user-attachments/assets/e320d608-8b25-44ad-900d-64f4bdeee821" />
+
+
+## 6. View Planting Logs
+
+You can view all Planting Logs.
+
+<img width="440" alt="Screenshot 2025-04-23 at 10 46 55 PM" src="https://github.com/user-attachments/assets/485cfbc7-a667-43e9-a062-bcf3c24777b8" />
+
+
+## 7. Schedule Gardening Tasks
+
+You can add Plant Name, Schedule Date and Note.
+
+<img width="352" alt="Screenshot 2025-04-23 at 10 48 41 PM" src="https://github.com/user-attachments/assets/82b7fafc-b3ed-4945-baa6-d446ed6788c3" />
+
+
+## 8. View Scheduled Tasks
+
+You can view the Scheduled Tasks.
+
+<img width="531" alt="Screenshot 2025-04-23 at 10 49 05 PM" src="https://github.com/user-attachments/assets/2cfcc7dd-cc0f-47e4-a00c-5a36f052fec6" />
+
+
+
 ***
 
 # Version 2.0 (dated April 13, 2025)
